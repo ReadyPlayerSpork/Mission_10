@@ -1,0 +1,6 @@
+@mission_10_backend_HostAddress = http://localhost:5023
+
+GET {{mission_10_backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
